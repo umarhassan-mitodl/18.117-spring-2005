@@ -30,7 +30,6 @@
     "website": "18-117-topics-in-several-complex-variables-spring-2005"
   },
   "course_title": "Topics in Several Complex Variables",
-  "hide_download": true,
   "course_description": "This course covers harmonic theory on complex manifolds, the Hodge decomposition theorem, the Hard Lefschetz theorem, and Vanishing theorems. Some results and tools on deformation and uniformization of complex manifolds are also discussed.\n",
   "department_numbers": [
     "18"
@@ -41,7 +40,6 @@
     "content": "bb3689d3-591a-1a97-7c26-67a7bfe20fd6",
     "website": "18-117-topics-in-several-complex-variables-spring-2005"
   },
-  "hide_download_original": true,
   "learning_resource_types": [
     "Lecture Notes",
     "Problem Sets"
